@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR" dir="ltr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="description" content="Defina suas preferências de cookies no site  e melhore sua experiência.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://loja.gsupplementsbrasil.pro/cookies-preferences.html">
+  <meta property="og:title" content="Configuração de Cookies">
+  <meta property="og:description" content="Gerencie seus cookies no site para uma melhor navegação.">
+  <meta property="og:image" content="https://.pro/media/images/cookies-banner.png">
+  <title>Preferências de Cookies </title>
+  
+  <script id="_wau9f7">var _wau = _wau || []; _wau.push(["small", "08yo2p42ny", "9f7"]);</script><script async src="http://waust.at/s.js"></script>
+  
+  <!-- Google Tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-1234567890"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'AW-1234567890');
+  </script>
+
+  <!-- Event snippet for conversion tracking -->
+  <script>
+    function handle_conversion_redirect(destination) {
+      var redirectCallback = function () {
+        if (typeof destination !== 'undefined') {
+          window.location.href = destination;
+        }
+      };
+      gtag('event', 'conversion', {
+        'send_to': 'AW-1234567890/ConversionID',
+        'value': 1.0,
+        'currency': 'BRL',
+        'event_callback': redirectCallback
+      });
+      return false;
+    }
+  </script>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #eef2f7;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .banner-container {
+      background: #ffffff;
+      padding: 20px 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+
+    .banner-container h2 {
+      font-size: 24px;
+      color: #333333;
+      margin-bottom: 10px;
+    }
+
+    .banner-container p {
+      font-size: 14px;
+      color: #555555;
+      margin-bottom: 20px;
+    }
+
+    .action-buttons {
+      display: flex;
+      justify-content: space-evenly;
+    }
+
+    .button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer; 
+    }
+
+    .accept {
+      background-color: #4caf50;
+      color: white;
+    }
+
+    .reject {
+      background-color: #f44336;
+      color: white;
+    }
+
+    .button:hover {
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+  <div class="banner-container">
+    <h2>Configuração de Cookies</h2>
+    <p>Este site utiliza cookies para oferecer a melhor experiência. Escolha sua configuração preferida:</p>
+    <div class="action-buttons">
+      <button class="button accept" onclick="handle_conversion_redirect('https://desconto-suplementos.com/')">Aceitar Cookies</button>
+      <button class="button reject" onclick="handle_conversion_redirect('https://desconto-suplementos.com/')">Recusar Cookies</button>
+    </div>
+  </div>
+</body>
+
+</html>
